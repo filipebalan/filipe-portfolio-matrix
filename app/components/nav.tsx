@@ -1,40 +1,27 @@
-import Link from 'next/link'
-
-const navItems = {
-  '/': {
-    name: 'home',
-  },
-  '/blog': {
-    name: 'blog',
-  },
-  'https://vercel.com/templates/next.js/portfolio-starter-kit': {
-    name: 'deploy',
-  },
-}
-
 export function Navbar() {
+  const navItems = {
+    '#home': { name: 'Início' },
+    '#sobre': { name: 'Sobre Mim' },
+    '#skills': { name: 'Skills' },
+    '#projetos': { name: 'Projetos' },
+  };
+
   return (
-    <aside className="-ml-[8px] mb-16 tracking-tight">
-      <div className="lg:sticky lg:top-20">
-        <nav
-          className="flex flex-row items-start relative px-0 pb-0 fade md:overflow-auto scroll-pr-6 md:relative"
-          id="nav"
-        >
-          <div className="flex flex-row space-x-0 pr-10">
-            {Object.entries(navItems).map(([path, { name }]) => {
-              return (
-                <Link
-                  key={path}
-                  href={path}
-                  className="transition-all hover:text-neutral-800 dark:hover:text-neutral-200 flex align-middle relative py-1 px-2 m-1"
-                >
-                  {name}
-                </Link>
-              )
-            })}
-          </div>
-        </nav>
+    <nav className="sticky top-0 z-50 bg-black/90 backdrop-blur-sm border-b border-[#00FF41]/20 py-4">
+      <div className="max-w-4xl mx-auto px-4 flex justify-between items-center">
+        <span className="font-bold text-xl text-glow text-[#00FF41]">FB</span>
+        <div className="flex gap-6">
+          {Object.entries(navItems).map(([path, { name }]) => (
+            <a
+              key={path}
+              href={path}
+              className="text-zinc-400 hover:text-[#00FF41] transition-all duration-300 text-sm font-mono tracking-wide"
+            >
+              {name}
+            </a>
+          ))}
+        </div>
       </div>
-    </aside>
-  )
+    </nav>
+  );
 }
