@@ -6,9 +6,9 @@ export const metadata = {
   title: 'Filipe Balan | Desenvolvedor Backend',
   description: 'Portfólio de Engenharia de Software focada em Java, Spring Boot, Node.js e APIs RESTful.',
   openGraph: {
-    title: 'Filipe Balan_ | Backend Developer',
+    title: 'Filipe Balan | Backend Developer',
     description: 'Transformando regras de negócio em soluções seguras. Foco em arquitetura limpa e resiliência.',
-    url: 'https://filipebalan.vercel.app', 
+    url: 'https://filipe-portfolio-matrix-cac5.vercel.app', 
     siteName: 'Filipe Balan',
     locale: 'pt_BR',
     type: 'website',
