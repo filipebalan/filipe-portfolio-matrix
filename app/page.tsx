@@ -1,5 +1,5 @@
-import { FaJava, FaNodeJs, FaGithub, FaLinkedin, FaFileDownload, FaDocker, FaGitAlt, FaEnvelope } from 'react-icons/fa';
-import { SiSpringboot, SiPostgresql, SiPostman, SiTypescript, SiJavascript } from 'react-icons/si';
+import { FaJava, FaAws, FaGithub, FaLinkedin, FaFileDownload, FaDocker, FaGitAlt, FaEnvelope } from 'react-icons/fa';
+import { SiSpringboot, SiSpringsecurity, SiApachekafka, SiJsonwebtokens, SiJunit5, SiPostgresql, SiTypescript, SiJavascript } from 'react-icons/si';
 import { TbSql } from 'react-icons/tb';
 
 export default function Page() {
@@ -21,7 +21,7 @@ export default function Page() {
         </h1>
         
         <h2 className="text-xl md:text-2xl text-zinc-400 mb-6 font-semibold tracking-wide">
-          // BACKEND DEVELOPER | JAVA & NODE.JS
+          // BACKEND DEVELOPER | JAVA & EVENT-DRIVEN SYSTEMS
         </h2>
         
         <p className="text-zinc-400 mb-10 max-w-2xl leading-relaxed text-lg bg-black/70 p-5 border-l-2 border-[#00FF41] backdrop-blur-md rounded-r-lg shadow-lg">
@@ -51,13 +51,13 @@ export default function Page() {
             <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#00FF41]/20 to-transparent"></div>
             
             <p>
-              Direto de Teresina-PI para o mundo do código, sou um desenvolvedor backend focado em construir a espinha dorsal de aplicações web. Atualmente concilio minha graduação em Análise e Desenvolvimento de Sistemas pela Faculdade Anhanguera com a imersão prática do Bootcamp Santander Backend Java.
+              Direto de Teresina-PI para o mundo do código, sou um desenvolvedor backend que constrói a espinha dorsal de aplicações web — a parte que ninguém vê, mas que não pode falhar. Concilio minha graduação em Análise e Desenvolvimento de Sistemas pela Anhanguera com a imersão prática do Bootcamp Santander Backend Java.
             </p>
             <p>
-              Acredito que um bom código é como uma boa música, área onde também atuo: ambos exigem ritmo, harmonia, muito estudo e prática. Minha trajetória me ensinou a ter uma forte capacidade analítica lidando com operações de alta demanda, onde a integridade dos dados e a resolução de problemas em tempo real são cruciais.
+              Não aprendi programação numa sala de empresa — aprendi discutindo código com outros devs num grupo de open source pelo Discord, e na teimosia de ir até o fim em cada projeto: não parar no tutorial, mas implementar de verdade, como o Transactional Outbox Pattern com Kafka que resolvi pra evitar inconsistência entre sistemas. Acredito que bom código é como boa música — os dois exigem ritmo, disciplina e prática repetida até sair certo.
             </p>
             <p>
-              Meu objetivo não é apenas fazer o código compilar, mas arquitetar APIs RESTful resilientes, utilizando boas práticas como Clean Code e Padrão DTO, garantindo que o sistema seja tão seguro e organizado nos bastidores quanto a interface é para o usuário.
+              Meu objetivo não é só fazer o código compilar, mas arquitetar sistemas resilientes com boas práticas como DDD e Clean Code, prontos pra rodar sob pressão real. Falta a primeira chance de provar isso dentro de um time — o resto eu já mostrei sozinho.
             </p>
           </div>
 
@@ -78,12 +78,12 @@ export default function Page() {
       {/* SEÇÃO: SKILLS */}
       <section id="skills" className="pt-24 scroll-mt-24">
         <h3 className="text-2xl md:text-3xl font-bold text-[#00FF41] mb-8 tracking-wider">TECNOLOGIAS</h3>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           
           <div className="border border-zinc-800 p-6 bg-black/60 backdrop-blur-md rounded-lg hover:border-[#00FF41]/30 transition-colors shadow-xl">
             <h4 className="text-white font-bold mb-6 pb-2 border-b border-zinc-800">Linguagens</h4>
             <div className="flex flex-col gap-4 text-sm font-mono">
-              <span className="flex items-center gap-3 text-zinc-300 hover:text-[#00FF41] transition-colors"><FaJava size={20} /> Java (17+)</span>
+              <span className="flex items-center gap-3 text-zinc-300 hover:text-[#00FF41] transition-colors"><FaJava size={20} /> Java 21</span>
               <span className="flex items-center gap-3 text-zinc-300 hover:text-[#00FF41] transition-colors"><SiJavascript size={20} /> JavaScript</span>
               <span className="flex items-center gap-3 text-zinc-300 hover:text-[#00FF41] transition-colors"><SiTypescript size={20} /> TypeScript</span>
               <span className="flex items-center gap-3 text-zinc-300 hover:text-[#00FF41] transition-colors"><TbSql size={22} /> SQL</span>
@@ -91,21 +91,30 @@ export default function Page() {
           </div>
 
           <div className="border border-zinc-800 p-6 bg-black/60 backdrop-blur-md rounded-lg hover:border-[#00FF41]/30 transition-colors shadow-xl">
-            <h4 className="text-white font-bold mb-6 pb-2 border-b border-zinc-800">Frameworks & Runtimes</h4>
+            <h4 className="text-white font-bold mb-6 pb-2 border-b border-zinc-800">Frameworks</h4>
             <div className="flex flex-col gap-4 text-sm font-mono">
               <span className="flex items-center gap-3 text-zinc-300 hover:text-[#00FF41] transition-colors"><SiSpringboot size={20} /> Spring Boot</span>
-              <span className="flex items-center gap-3 text-zinc-300 hover:text-[#00FF41] transition-colors"><FaNodeJs size={20} /> Node.js</span>
+              <span className="flex items-center gap-3 text-zinc-300 hover:text-[#00FF41] transition-colors"><SiSpringsecurity size={20} /> Spring Security</span>
               <span className="flex items-center gap-3 text-zinc-300 hover:text-[#00FF41] transition-colors"><FaJava size={20} /> Jakarta EE</span>
             </div>
           </div>
 
           <div className="border border-zinc-800 p-6 bg-black/60 backdrop-blur-md rounded-lg hover:border-[#00FF41]/30 transition-colors shadow-xl">
-            <h4 className="text-white font-bold mb-6 pb-2 border-b border-zinc-800">Ferramentas & DBs</h4>
+            <h4 className="text-white font-bold mb-6 pb-2 border-b border-zinc-800">Arquitetura & Testes</h4>
+            <div className="flex flex-col gap-4 text-sm font-mono">
+              <span className="flex items-center gap-3 text-zinc-300 hover:text-[#00FF41] transition-colors"><SiApachekafka size={20} /> Apache Kafka</span>
+              <span className="flex items-center gap-3 text-zinc-300 hover:text-[#00FF41] transition-colors"><SiJsonwebtokens size={20} /> JWT</span>
+              <span className="flex items-center gap-3 text-zinc-300 hover:text-[#00FF41] transition-colors"><SiJunit5 size={20} /> JUnit 5</span>
+            </div>
+          </div>
+
+          <div className="border border-zinc-800 p-6 bg-black/60 backdrop-blur-md rounded-lg hover:border-[#00FF41]/30 transition-colors shadow-xl">
+            <h4 className="text-white font-bold mb-6 pb-2 border-b border-zinc-800">Dados & Cloud</h4>
             <div className="flex flex-col gap-4 text-sm font-mono">
               <span className="flex items-center gap-3 text-zinc-300 hover:text-[#00FF41] transition-colors"><SiPostgresql size={20} /> PostgreSQL</span>
               <span className="flex items-center gap-3 text-zinc-300 hover:text-[#00FF41] transition-colors"><FaDocker size={20} /> Docker</span>
+              <span className="flex items-center gap-3 text-zinc-300 hover:text-[#00FF41] transition-colors"><FaAws size={20} /> AWS</span>
               <span className="flex items-center gap-3 text-zinc-300 hover:text-[#00FF41] transition-colors"><FaGitAlt size={20} /> Git / GitHub</span>
-              <span className="flex items-center gap-3 text-zinc-300 hover:text-[#00FF41] transition-colors"><SiPostman size={20} /> Postman</span>
             </div>
           </div>
 
@@ -117,20 +126,20 @@ export default function Page() {
         <h3 className="text-2xl md:text-3xl font-bold text-[#00FF41] mb-8 tracking-wider">PROJETOS</h3>
         
         <div className="grid md:grid-cols-2 gap-8">
-          
+
           <div className="group border border-zinc-800 bg-black/60 backdrop-blur-md p-6 rounded-lg hover:border-[#00FF41]/50 transition-all duration-300 relative overflow-hidden shadow-xl flex flex-col justify-between">
             <div>
               <div className="absolute top-0 left-0 w-full h-1 bg-[#00FF41] transform -translate-x-full group-hover:translate-x-0 transition-transform duration-500"></div>
               
               <div className="flex justify-between items-start mb-4">
-                <h4 className="text-xl font-bold text-white group-hover:text-[#00FF41] transition-colors">Motor Financeiro e Tributário</h4>
-                <a href="https://github.com/filipebalan" target="_blank" className="flex items-center gap-1 text-zinc-500 hover:text-[#00FF41] text-sm font-mono"><FaGithub /> Repo</a>
+                <h4 className="text-xl font-bold text-white group-hover:text-[#00FF41] transition-colors">Motor de Pagamentos — Alta Concorrência</h4>
+                <a href="https://github.com/filipebalan/motor-pagamentos-api" target="_blank" className="flex items-center gap-1 text-zinc-500 hover:text-[#00FF41] text-sm font-mono"><FaGithub /> Repo</a>
               </div>
-              <p className="text-xs font-mono text-[#00FF41] mb-6 border border-[#00FF41]/30 inline-block px-2 py-1 bg-[#00FF41]/10 rounded">Java | Spring Boot | PostgreSQL</p>
+              <p className="text-xs font-mono text-[#00FF41] mb-6 border border-[#00FF41]/30 inline-block px-2 py-1 bg-[#00FF41]/10 rounded">Java 21 | Spring Boot 4.1 | DDD | Docker</p>
               <ul className="space-y-3 text-sm text-zinc-400 leading-relaxed mb-6">
-                <li className="flex gap-2"><span className="text-[#00FF41] mt-0.5">{">"}</span> Desenvolvimento do core de uma API RESTful para cálculo de impostos e retenções.</li>
-                <li className="flex gap-2"><span className="text-[#00FF41] mt-0.5">{">"}</span> Precisão monetária absoluta implementada através da classe BigDecimal.</li>
-                <li className="flex gap-2"><span className="text-[#00FF41] mt-0.5">{">"}</span> Arquitetura Limpa, padrão DTO para blindagem de dados e @RestControllerAdvice.</li>
+                <li className="flex gap-2"><span className="text-[#00FF41] mt-0.5">{">"}</span> Microsserviço financeiro Event-Driven: valida via filtro de API Key, emite evento e retorna 202 Accepted, processando a transferência de forma assíncrona (@Async).</li>
+                <li className="flex gap-2"><span className="text-[#00FF41] mt-0.5">{">"}</span> Value Object Cpf blindado na instância e Pessimistic Locking (FOR UPDATE) para eliminar Race Conditions.</li>
+                <li className="flex gap-2"><span className="text-[#00FF41] mt-0.5">{">"}</span> Tratamento global de erros no padrão RFC 7807 e testes de integração ponta a ponta com JUnit 5 e MockMvc.</li>
               </ul>
             </div>
           </div>
@@ -140,14 +149,31 @@ export default function Page() {
               <div className="absolute top-0 left-0 w-full h-1 bg-[#00FF41] transform -translate-x-full group-hover:translate-x-0 transition-transform duration-500"></div>
               
               <div className="flex justify-between items-start mb-4">
-                <h4 className="text-xl font-bold text-white group-hover:text-[#00FF41] transition-colors">Triagem Médica e Gestão</h4>
-                <a href="https://github.com/filipebalan" target="_blank" className="flex items-center gap-1 text-zinc-500 hover:text-[#00FF41] text-sm font-mono"><FaGithub /> Repo</a>
+                <h4 className="text-xl font-bold text-white group-hover:text-[#00FF41] transition-colors">Estoque API — Mensageria Orientada a Eventos</h4>
+                <a href="https://github.com/filipebalan/estoque-api" target="_blank" className="flex items-center gap-1 text-zinc-500 hover:text-[#00FF41] text-sm font-mono"><FaGithub /> Repo</a>
               </div>
-              <p className="text-xs font-mono text-[#00FF41] mb-6 border border-[#00FF41]/30 inline-block px-2 py-1 bg-[#00FF41]/10 rounded">Node.js | JavaScript | PostgreSQL</p>
+              <p className="text-xs font-mono text-[#00FF41] mb-6 border border-[#00FF41]/30 inline-block px-2 py-1 bg-[#00FF41]/10 rounded">Java 21 | Spring Boot 4.1 | Apache Kafka | Docker Compose</p>
               <ul className="space-y-3 text-sm text-zinc-400 leading-relaxed mb-6">
-                <li className="flex gap-2"><span className="text-[#00FF41] mt-0.5">{">"}</span> Lógica de programação focada no gerenciamento de fluxo assíncrono.</li>
-                <li className="flex gap-2"><span className="text-[#00FF41] mt-0.5">{">"}</span> Algoritmo de ordenação dinâmica para filas de atendimento em tempo real.</li>
-                <li className="flex gap-2"><span className="text-[#00FF41] mt-0.5">{">"}</span> Modelagem relacional para garantir integridade e rastreabilidade.</li>
+                <li className="flex gap-2"><span className="text-[#00FF41] mt-0.5">{">"}</span> Transactional Outbox Pattern para eliminar o Dual Write entre PostgreSQL e Kafka: evento de domínio e atualização de saldo na mesma transação atômica.</li>
+                <li className="flex gap-2"><span className="text-[#00FF41] mt-0.5">{">"}</span> Worker de polling (OutboxRelayProcessor) garantindo entrega confiável mesmo com falha temporária do broker.</li>
+                <li className="flex gap-2"><span className="text-[#00FF41] mt-0.5">{">"}</span> Infraestrutura via Docker Compose, Kafka em modo KRaft (sem Zookeeper) e observabilidade via Kafka UI.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div className="group border border-zinc-800 bg-black/60 backdrop-blur-md p-6 rounded-lg hover:border-[#00FF41]/50 transition-all duration-300 relative overflow-hidden shadow-xl flex flex-col justify-between md:col-span-2 md:max-w-[calc(50%-1rem)] md:mx-auto">
+            <div>
+              <div className="absolute top-0 left-0 w-full h-1 bg-[#00FF41] transform -translate-x-full group-hover:translate-x-0 transition-transform duration-500"></div>
+              
+              <div className="flex justify-between items-start mb-4">
+                <h4 className="text-xl font-bold text-white group-hover:text-[#00FF41] transition-colors">Motor Financeiro e Tributário</h4>
+                <a href="https://github.com/filipebalan/api-imposto-renda" target="_blank" className="flex items-center gap-1 text-zinc-500 hover:text-[#00FF41] text-sm font-mono"><FaGithub /> Repo</a>
+              </div>
+              <p className="text-xs font-mono text-[#00FF41] mb-6 border border-[#00FF41]/30 inline-block px-2 py-1 bg-[#00FF41]/10 rounded">Java 21 | Spring Boot | JWT | PostgreSQL</p>
+              <ul className="space-y-3 text-sm text-zinc-400 leading-relaxed mb-6">
+                <li className="flex gap-2"><span className="text-[#00FF41] mt-0.5">{">"}</span> API RESTful em produção para automação do cálculo de IRPF com regras tributárias progressivas.</li>
+                <li className="flex gap-2"><span className="text-[#00FF41] mt-0.5">{">"}</span> Autenticação stateless com Spring Security e JWT, precisão monetária absoluta via BigDecimal (HALF_UP).</li>
+                <li className="flex gap-2"><span className="text-[#00FF41] mt-0.5">{">"}</span> Documentação interativa via Swagger/OpenAPI, disponível 24/7 em cloud com monitoramento contínuo.</li>
               </ul>
             </div>
           </div>
